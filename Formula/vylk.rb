@@ -1,14 +1,14 @@
 class Vylk < Formula
   desc "Lightweight, low-resource single-binary markdown notes editor"
   homepage "https://github.com/toxdes/vylk"
-  version "3.1.3"
+  version "3.1.4"
   on_intel do
-    url "https://packages.toxdes.com/releases/vylk-3.1.3-macos-amd64.zip"
-    sha256 "4906351a14b9523649cf8ca8f1b88bdbc972f03546353d985e5605d8e142643d"
+    url "https://packages.toxdes.com/releases/vylk-3.1.4-macos-amd64.zip"
+    sha256 "a856db214f95c9f5c3e959647804cd00d888982186255b3a2c4378709bc68648"
   end
   on_arm do
-    url "https://packages.toxdes.com/releases/vylk-3.1.3-macos-arm64.zip"
-    sha256 "a104e251a42bca44b3963d058a7c0c73f1b94fbcca133a53b4817586d5a4b70f"
+    url "https://packages.toxdes.com/releases/vylk-3.1.4-macos-arm64.zip"
+    sha256 "9483e298c76605427a1e64e701f63794a425dc062b4baa76e105f46af04a896f"
   end
 
   def install
